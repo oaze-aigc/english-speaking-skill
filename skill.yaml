@@ -1,0 +1,15 @@
+name: english_speaking
+version: 0.1.0
+description: 陪你练英语口语：情景对话、跟读纠音、表达升级、卡壳救援。先让你说完再纠错，按你的水平调语速和词汇难度。触发词「陪我练英语口语」。
+author: oaze-aigc
+license: MIT
+language: zh-CN
+triggers:
+  - 陪我练英语口语
+tags:
+  - english-speaking
+  - oral-english
+  - conversation
+  - chinese
+  - agent-skill
+  - claude-skill
